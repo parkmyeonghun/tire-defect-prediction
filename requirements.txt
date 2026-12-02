@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+xgboost>=2.0
+lightgbm>=4.0
+catboost
+optuna
+imbalanced-learn
+matplotlib
+seaborn
+pytest
